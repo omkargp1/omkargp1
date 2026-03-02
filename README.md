@@ -16,7 +16,6 @@
 
 I'm a Data Analyst and BI engineer with **4+ years of experience** turning complex, ambiguous business problems into measurable KPIs and actionable dashboards. Currently pursuing a **Master's in Data Science at UMBC** (GPA: 3.89/4.0), I specialize in large-scale SQL analysis, Tableau BI infrastructure, and applying machine learning to real-world datasets.
 
-- 🔭 Currently building AI-enhanced analytics systems and NL→SQL agents
 - 🎓 MPS in Data Science w/ Project Management Certificate — UMBC (May 2026)
 - 🏢 Former Programmer Analyst @ Bitwise Solutions | Data Analytics Intern @ Datana Solutions
 - 📊 Passionate about KPI strategy, dashboard architecture, and experimentation
@@ -57,7 +56,7 @@ I'm a Data Analyst and BI engineer with **4+ years of experience** turning compl
 
 ## 🚀 Featured Projects
 
-### 💳 Lynx AI — Credit Card Fraud Detection
+### 💳 AI enhanced Credit Card Fraud Detection
 > Python · Scikit-learn · Qwen2.5 LLM · QLoRA · DuckDB · Gradio
 
 An end-to-end AI-powered fraud detection system combining classical ML with fine-tuned large language models.
